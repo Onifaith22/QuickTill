@@ -22,7 +22,10 @@ check() {
 health_ok() { curl -fsS --max-time 5 "$API/health" | grep -q '"status":"healthy"'; }
 
 # 2. Version endpoint answers (shows which release is running)
-version_ok() { curl -fsS --max-time 5 "$API/version" | grep -q '"version"'; }
+version_ok() {
+  curl -fsS --max-time 5 "$API/version" |
+    grep -Eq '"version"[[:space:]]*:[[:space:]]*"[^"]+"'
+}
 
 # 3. Real checkout code path works: 2 x Coffee (1500) must total 3000
 checkout_ok() {
