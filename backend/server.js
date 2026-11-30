@@ -40,6 +40,8 @@ app.post("/api/checkout", (req, res) => {
     "Meat Pie": 1800,
     "Bottled Water": 700,
     "Blueberry Muffin": 1200,
+    Burger: 2500,
+    "Iced Tea": 1000,
   };
 
   let total = 0;
