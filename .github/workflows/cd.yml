@@ -69,7 +69,7 @@ jobs:
       STAGING_API: https://app-quicktill-ioprww-staging.azurewebsites.net
       STAGING_WEB: https://app-quicktill-web-ioprww-staging.azurewebsites.net
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: ${{ github.event.workflow_run.head_sha }}
 
@@ -92,7 +92,7 @@ jobs:
       PROD_API: https://app-quicktill-ioprww.azurewebsites.net
       PROD_WEB: https://app-quicktill-web-ioprww.azurewebsites.net
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: ${{ github.event.workflow_run.head_sha }}
 
