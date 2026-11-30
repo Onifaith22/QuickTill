@@ -1,7 +1,19 @@
-import react from '@vitejs/plugin-react'
-import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react';
+import { defineConfig } from 'vite';
+import { products } from './src/products.js';
 
-// https://vite.dev/config/
 export default defineConfig({
-  plugins: [react()],
-})
+  plugins: [
+    react(),
+    {
+      name: 'expose-product-catalogue',
+      generateBundle() {
+        this.emitFile({
+          type: 'asset',
+          fileName: 'products.json',
+          source: JSON.stringify(products),
+        });
+      },
+    },
+  ],
+});

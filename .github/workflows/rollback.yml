@@ -50,4 +50,4 @@ jobs:
       - name: Health gate (production)
         run: |
           echo "Production now: $(curl -fsS --max-time 5 "$PROD_API/version")" >> "$GITHUB_STEP_SUMMARY"
-          bash scripts/health-check.sh "$PROD_API" "$PROD_WEB"
+          bash scripts/health-check.sh "$PROD_API" "$PROD_WEB" rollback

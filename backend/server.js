@@ -5,6 +5,17 @@ const PORT = process.env.PORT || 5000;
 
 app.use(express.json());
 app.use(cors());
+const products = {
+  Coffee: 1500,
+  Sandwich: 3500,
+  "Orange Juice": 2000,
+  Donut: 1200,
+  "Meat Pie": 1800,
+  "Bottled Water": 700,
+  "Blueberry Muffin": 1200,
+  Burger: 2500,
+  "Iced Tea": 1000,
+};
 
 // Health check
 app.get("/health", (req, res) => {
@@ -21,6 +32,10 @@ app.get("/version", (req, res) => {
     version: process.env.APP_VERSION || "1.0.0",
   });
 });
+// Product catalogue
+app.get("/api/products", (req, res) => {
+  res.status(200).json(products);
+});
 
 // Simulated checkout
 app.post("/api/checkout", (req, res) => {
@@ -32,17 +47,6 @@ app.post("/api/checkout", (req, res) => {
     });
   }
 
-  const products = {
-    Coffee: 1500,
-    Sandwich: 3500,
-    "Orange Juice": 2000,
-    Donut: 1200,
-    "Meat Pie": 1800,
-    "Bottled Water": 700,
-    "Blueberry Muffin": 1200,
-    Burger: 2500,
-    "Iced Tea": 1000,
-  };
 
   let total = 0;
 

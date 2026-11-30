@@ -130,4 +130,4 @@ jobs:
         if: failure() && steps.swap_backend.outcome == 'success'
         run: |
           echo "Rolled back: \`$TAG\` failed in production" >> "$GITHUB_STEP_SUMMARY"
-          bash scripts/health-check.sh "$PROD_API" "$PROD_WEB"
+          bash scripts/health-check.sh "$PROD_API" "$PROD_WEB" rollback
