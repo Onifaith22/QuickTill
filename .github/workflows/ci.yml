@@ -41,9 +41,12 @@ jobs:
       - name: Build and start containers
         run: docker compose up -d --build --wait --wait-timeout 90
 
-      # Same script the deploy workflow will run against the staging slot before any swap
-      - name: Run health gate
-        run: bash scripts/health-check.sh http://localhost:5000 http://localhost:8080
+           # Basic local smoke test only. Full release validation runs against Azure staging in CD.
+      - name: Run Docker smoke test
+        run: |
+          curl -fsS http://localhost:5000/health
+          curl -fsS http://localhost:5000/version
+          curl -fsS http://localhost:8080/
 
       - name: Show container logs on failure
         if: failure()

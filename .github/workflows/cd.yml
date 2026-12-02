@@ -79,7 +79,7 @@ jobs:
           bash scripts/wait-for-version.sh "$STAGING_API/version" "$TAG"
           bash scripts/wait-for-version.sh "$STAGING_WEB/version.txt" "$TAG"
 
-      # Same script CI runs on every PR. A failure here fails the job and blocks the swap
+     # Full release validation against Azure staging. A failure blocks the production swap.
       - name: Run health gate
         run: bash scripts/health-check.sh "$STAGING_API" "$STAGING_WEB"
 
