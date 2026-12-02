@@ -38,10 +38,10 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
+      # Basic local smoke test only. Full release validation runs against Azure staging in CD.
       - name: Build and start containers
         run: docker compose up -d --build --wait --wait-timeout 90
 
-           # Basic local smoke test only. Full release validation runs against Azure staging in CD.
       - name: Run Docker smoke test
         run: |
           curl -fsS http://localhost:5000/health
