@@ -6,6 +6,6 @@ export const products = [
   { id: 5, name: 'Meat Pie', price: 1800, emoji: '🥧' },
   { id: 6, name: 'Bottled Water', price: 700, emoji: '💧' },
   { id: 7, name: 'Blueberry Muffin', price: 1200, emoji: '🧁' },
-  { id: 8, name: 'Burger', price: 2500, emoji: '🍔' },
+  { id: 8, name: 'Croissant', price: 2500, emoji: '🥐' },
   { id: 9, name: 'Iced Tea', price: 1000, emoji: '🥤' },
 ];

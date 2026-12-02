@@ -13,7 +13,7 @@ const products = {
   "Meat Pie": 1800,
   "Bottled Water": 700,
   "Blueberry Muffin": 1200,
-  Burger: 2500,
+  Croissant: 2500,
   "Iced Tea": 1000,
 };
 
