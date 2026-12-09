@@ -15,6 +15,7 @@ const products = {
   "Blueberry Muffin": 1200,
   Croissant: 2500,
   "Iced Tea": 1000,
+  Pizza: 3000,
 };
 
 // Health check
