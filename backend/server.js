@@ -14,7 +14,7 @@ const products = {
   "Bottled Water": 700,
   "Blueberry Muffin": 1200,
   Croissant: 2500,
-  Fries: 2000,
+  "Hot dog": 2500,
 };
 
 // Health check
