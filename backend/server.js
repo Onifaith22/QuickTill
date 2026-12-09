@@ -14,7 +14,6 @@ const products = {
   "Bottled Water": 700,
   "Blueberry Muffin": 1200,
   Croissant: 2500,
-  "Iced Tea": 1000,
   Pizza: 3000,
 };
 
